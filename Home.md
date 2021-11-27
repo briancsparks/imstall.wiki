@@ -10,4 +10,6 @@ cd cmake-3.20.0/
 ./bootstrap
 make
 sudo make install
+
+cmake --version
 ```
